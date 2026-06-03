@@ -1,0 +1,40 @@
+.palette-swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  padding: 16px 0 8px;
+}
+
+.palette-swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.palette-swatch__colour {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.palette-swatch__colour:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.palette-swatch__name {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgb(var(--now-color--text--primary, 41, 41, 41));
+  text-align: center;
+}
+
+.palette-swatch__hex {
+  font-size: 11px;
+  font-family: monospace;
+  color: rgb(var(--now-color--text--secondary, 109, 109, 109));
+  text-transform: uppercase;
+}
